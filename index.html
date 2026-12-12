@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>bagadC2, LAN phone remote for Windows</title>
+  <meta name="description" content="Control Windows from your phone over local Wi-Fi. Live cursor trackpad, real Windows audio mixer, instant screenshot clipboard, and LAN video streaming." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100,400;100,500;125,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./site.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead__inner">
+      <a class="wordmark" href="#top">bagadC2</a>
+      <nav class="masthead__nav" aria-label="Primary">
+        <a class="masthead__link" href="#screens">Screens</a>
+        <a class="masthead__link" href="#architecture">Architecture</a>
+        <a class="masthead__link" href="#requirements">Requirements</a>
+        <a class="btn btn--secondary btn--nav" href="#early-access">Early access</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy settle">
+          <h1>Control Windows over your home Wi&#8209;Fi.</h1>
+          <p class="lead">Live cursor trackpad, real Windows audio mixer, and instant screenshot paste.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#early-access">Request early access</a>
+            <a class="btn btn--secondary" href="#screens">Inspect the screens</a>
+          </div>
+        </div>
+
+        <div class="stage-well">
+          <figure class="screen-slot" data-slot="hero" data-kind="product" data-alt="bagadC2 Pad screen running live on phone showing keys deck, clipboard tools, and dot-grid trackpad">
+            <img src="./screens/pad.png" width="780" height="1688" alt="bagadC2 Pad interface with D-pad, key grid, clipboard controls, and touch trackpad" fetchpriority="high" />
+          </figure>
+          <div class="stage-well__notes">
+            <div class="stage-well__item">
+              <p class="stage-well__title">Live cursor trackpad</p>
+              <p>Hold to drag, two-finger scroll, or stream the region under your cursor directly inside the pad.</p>
+            </div>
+            <div class="stage-well__item">
+              <p class="stage-well__title">Instant clipboard paste</p>
+              <p>Pull Windows screenshots to your phone Share sheet, or send phone captures straight into Ctrl+V on your PC.</p>
+            </div>
+            <div class="stage-well__item">
+              <p class="stage-well__title">Real Windows audio</p>
+              <p>Switch output devices and adjust per-app WASAPI sliders while scrubbing any playing media timeline.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screens">
+      <div class="container">
+        <div class="section-head">
+          <h2>Three surfaces, one remote.</h2>
+          <p class="lead">Captured straight from the running Windows companion and mobile PWA.</p>
+        </div>
+
+        <div class="switcher" data-switch>
+          <div class="seg" role="tablist" aria-label="Product screens">
+            <button type="button" class="seg__tab" role="tab" id="tab-media" aria-selected="true" aria-controls="panel-media">Media and audio</button>
+            <button type="button" class="seg__tab" role="tab" id="tab-shortcuts" aria-selected="false" aria-controls="panel-shortcuts" tabindex="-1">Shortcuts</button>
+            <button type="button" class="seg__tab" role="tab" id="tab-pad" aria-selected="false" aria-controls="panel-pad" tabindex="-1">Pad</button>
+          </div>
+
+          <section class="switch-panel" role="tabpanel" id="panel-media" aria-labelledby="tab-media">
+            <div class="switch-panel__copy">
+              <h3>Now playing, mixer, and output switcher</h3>
+              <p>Scrub playback position over WinRT media sessions, switch audio interfaces in one tap, and beam YouTube or Spotify links straight to your PC.</p>
+              <ul class="fact-list">
+                <li><strong>Output switcher</strong><span>Change default Windows playback devices on the fly</span></li>
+                <li><strong>Timeline scrub</strong><span>Seek directly or jump ten seconds back and forward</span></li>
+                <li><strong>Beam to PC</strong><span>Share any phone link or query to open on the desktop</span></li>
+              </ul>
+            </div>
+            <figure class="screen-slot" data-slot="screen-media" data-kind="product" data-alt="bagadC2 Media tab showing active track, volume slider, and Windows output device switcher">
+              <img src="./screens/media.png" width="780" height="1688" alt="bagadC2 Media screen with album art, timeline scrubber, volume bar, and output device list" />
+            </figure>
+          </section>
+
+          <section class="switch-panel" role="tabpanel" id="panel-shortcuts" aria-labelledby="tab-shortcuts" hidden>
+            <div class="switch-panel__copy">
+              <h3>Paginated command deck</h3>
+              <p>Swipe across Keys, Browser, Window, and Apps decks for tabs, window snapping, Snipping Tool, virtual desktops, and one-tap app switching.</p>
+              <ul class="fact-list">
+                <li><strong>Browser deck</strong><span>New tab, switch tabs, reload, address bar, DevTools</span></li>
+                <li><strong>Window deck</strong><span>Snap left or right, maximize, Snip, Task Manager</span></li>
+                <li><strong>App launcher</strong><span>Focus or launch Chrome, Spotify, Cursor, and Explorer</span></li>
+              </ul>
+            </div>
+            <figure class="screen-slot" data-slot="screen-shortcuts" data-kind="product" data-alt="bagadC2 paginated shortcut deck showing Browser controls">
+              <img src="./screens/shortcuts.png" width="780" height="1688" alt="bagadC2 Pad view swiped to the Browser shortcut deck" />
+            </figure>
+          </section>
+
+          <section class="switch-panel" role="tabpanel" id="panel-pad" aria-labelledby="tab-pad" hidden>
+            <div class="switch-panel__copy">
+              <h3>Trackpad, keys, and live typing</h3>
+              <p>Move the pointer with acceleration, hold still to drag windows or files, and toggle a live cursor preview without leaving the pad.</p>
+              <ul class="fact-list">
+                <li><strong>Drag lock</strong><span>Long-press or tap Hold to drag across wide monitors</span></li>
+                <li><strong>Cursor display</strong><span>Optional low-latency MJPEG feed at 1x or 2x zoom</span></li>
+                <li><strong>Clipboard</strong><span>Writes both CF_DIB and PNG on Windows, then pastes</span></li>
+              </ul>
+            </div>
+            <figure class="screen-slot" data-slot="screen-pad" data-kind="product" data-alt="bagadC2 Pad view with D-pad, modifier keys, and trackpad">
+              <img src="./screens/pad.png" width="780" height="1688" alt="bagadC2 Pad screen showing arrow keys, clipboard bar, and trackpad" />
+            </figure>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--wide" id="architecture">
+      <div class="container compare-split">
+        <div>
+          <div class="section-head section-head--stack">
+            <h2>Direct on your router.</h2>
+            <p class="lead">Every tap travels directly from phone to workstation over your local network.</p>
+          </div>
+          <div class="compare-rows">
+            <div class="compare-row">
+              <h3>Zero cloud relay</h3>
+              <p>Cloud remotes route keystrokes and screens through external servers. bagadC2 binds strictly to your LAN with a local certificate and 6-digit PIN.</p>
+            </div>
+            <div class="compare-row">
+              <h3>Native Windows APIs</h3>
+              <p>Uses WASAPI for real output switching and per-app volume, WinRT for media scrubbing, and Windows Shell thumbnails for fast LAN video browsing.</p>
+            </div>
+            <div class="compare-row">
+              <h3>VLC byte-range streaming</h3>
+              <p>Stream local PC videos to VLC on Android over plain HTTP byte ranges with instant seeking and zero transcoding overhead.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="compare-well">
+          <figure class="screen-slot" data-slot="arch-screen" data-kind="product" data-alt="bagadC2 paginated Browser shortcut deck running on phone">
+            <img src="./screens/shortcuts.png" width="780" height="1688" alt="bagadC2 Browser shortcut deck over local Wi-Fi" />
+          </figure>
+          <p class="caption">Paginated shortcut decks over direct LAN WebSockets.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="requirements">
+      <div class="container">
+        <div class="section-head">
+          <h2>What it runs on.</h2>
+          <p class="lead">Lightweight companion on Windows, zero-install browser app on your phone.</p>
+        </div>
+
+        <div class="spec-table-wrap">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th scope="col">Component</th>
+                <th scope="col">Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Workstation host</th>
+                <td>Windows 10 or Windows 11 system tray app with optional Start with Windows toggle</td>
+              </tr>
+              <tr>
+                <th scope="row">Phone client</th>
+                <td>Progressive Web App for Android Chrome and iOS Safari with Share Target support</td>
+              </tr>
+              <tr>
+                <th scope="row">Network transport</th>
+                <td>Local HTTPS and WebSocket on port 8765, plus HTTP Range video streaming on port 8764</td>
+              </tr>
+              <tr>
+                <th scope="row">Authentication</th>
+                <td>6-digit PIN login, 14-day HMAC session tokens, and per-IP brute-force rate limiting</td>
+              </tr>
+              <tr>
+                <th scope="row">Privacy model</th>
+                <td>No accounts, no cloud relay, no analytics, and no internet connection required</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="early-access">
+      <div class="container">
+        <div class="close-split">
+          <div class="close-split__copy">
+            <h2>Get the Windows release.</h2>
+            <p class="lead">Leave your address to hear when the packaged Windows installer and mobile release open up.</p>
+            <form class="signup" data-endpoint="" novalidate>
+              <label for="email">Email address</label>
+              <div class="signup__row">
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+                <button class="btn btn--primary" type="submit">Notify me</button>
+              </div>
+              <p class="signup__help" id="email-help" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <figure class="screen-slot" data-slot="close-screen" data-kind="product" data-alt="bagadC2 Pad view running on phone">
+            <img src="./screens/pad.png" width="780" height="1688" alt="bagadC2 Pad remote interface on mobile" />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="container colophon__inner">
+      <p class="colophon__text">bagadC2 is a local-network workstation remote for Windows built by Shreyas Lokage. Hosted at bagadc2.shreyasl.work. Every screenshot on this page is captured directly from the live companion app.</p>
+      <div class="colophon__links">
+        <a href="#screens">Screens</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#requirements">Requirements</a>
+        <a href="#early-access">Early access</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Accessible tab switcher (first panel visible without script)
+      document.querySelectorAll("[data-switch]").forEach((root) => {
+        const tabs = [...root.querySelectorAll('[role="tab"]')];
+        const panels = [...root.querySelectorAll('[role="tabpanel"]')];
+        const activate = (idx, focusTab) => {
+          tabs.forEach((t, i) => {
+            const on = i === idx;
+            t.setAttribute("aria-selected", on ? "true" : "false");
+            t.tabIndex = on ? 0 : -1;
+            if (on && focusTab) t.focus();
+          });
+          panels.forEach((p, i) => { p.hidden = i !== idx; });
+        };
+        tabs.forEach((tab, idx) => {
+          tab.addEventListener("click", () => activate(idx, false));
+          tab.addEventListener("keydown", (e) => {
+            if (e.key === "ArrowRight") { e.preventDefault(); activate((idx + 1) % tabs.length, true); }
+            if (e.key === "ArrowLeft") { e.preventDefault(); activate((idx - 1 + tabs.length) % tabs.length, true); }
+            if (e.key === "Home") { e.preventDefault(); activate(0, true); }
+            if (e.key === "End") { e.preventDefault(); activate(tabs.length - 1, true); }
+          });
+        });
+      });
+
+      // Honest early-access form handler (until wired to an endpoint)
+      document.querySelectorAll("form[data-endpoint]").forEach((form) => {
+        const input = form.querySelector("input");
+        const help = form.querySelector("[aria-live]");
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const ok = input.checkValidity();
+          input.toggleAttribute("aria-invalid", !ok);
+          if (!ok) {
+            input.setAttribute("aria-describedby", help.id);
+            help.textContent = "That address looks incomplete. Write it as name@example.com.";
+            input.focus();
+            return;
+          }
+          if (!form.dataset.endpoint) {
+            help.textContent = "Nothing was sent: connect a form endpoint in docs/index.html to collect addresses.";
+            return;
+          }
+          fetch(form.dataset.endpoint, { method: "POST", body: new FormData(form) })
+            .then((r) => {
+              help.textContent = r.ok
+                ? "Added " + input.value.trim() + " to early access."
+                : "That did not go through. Try again in a minute.";
+            })
+            .catch(() => {
+              help.textContent = "That did not go through. Try again in a minute.";
+            });
+        });
+      });
+    })();
+  </script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+  document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
